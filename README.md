@@ -1,20 +1,14 @@
-<<<<<<< HEAD
-# covid_tracker_app
+Built this Covid 19 Tracking App with Real-Time Data to uderstand how data fetch and displayed in flutter.
 
-A new Flutter project.
+1. Animated Spalsh Screen with some delay.
+2. Real -time data showing with percentage of Recovered, Death, and Total effected patients using JSON serialization parsing daata into App.
+3. List of Countries dynamically showing the list and check through thier keyword.
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
+// Get,Post Method .
+Get, Post ,Fetch methods in REST architecture.
+JSON decoding and how to handle complex JSON data and fetch data in flutter.
 
-A few resources to get you started if this is your first Flutter project:
+Mapping , Listing , Future Builder , Parsing and Sharing data between screens.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-=======
-# Covid-19-Tracking-App
->>>>>>> 9349ef0d2fb591061f354bcf1af2265a72384aca
